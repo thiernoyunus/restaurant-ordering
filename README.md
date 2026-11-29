@@ -1,38 +1,28 @@
-<p align="center">
-  <img src=".github/assets/logo.png" width="112" alt="Restaurant Ordering logo" />
-</p>
+<p align="center"><img src="docs/images/icon.png" width="112" alt="Restaurant Ordering app icon"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/glow.svg?title=Restaurant+Ordering&subtitle=Build+an+order+and+check+out+%28demo%29&logo=ubereats&mode=dark" />
-    <img alt="Restaurant Ordering" src="https://shieldcn.dev/header/glow.svg?title=Restaurant+Ordering&subtitle=Build+an+order+and+check+out+%28demo%29&logo=ubereats&mode=light" />
-  </picture>
-</p>
+<h1 align="center">Restaurant Ordering</h1>
 
-<p align="center">
-  <a href="https://order-restaurant-app.netlify.app"><img alt="Live demo" src="https://shieldcn.dev/badge/Live-Demo-22c55e.svg?variant=secondary&logo=netlify" /></a>
-  <a href="https://vitejs.dev/"><img alt="Vite" src="https://shieldcn.dev/badge/Built_with-Vite-646CFF.svg?variant=secondary&logo=vite" /></a>
-  <a href="https://github.com/thiernoyunus/restaurant-ordering/commits"><img alt="Last commit" src="https://shieldcn.dev/github/last-commit/thiernoyunus/restaurant-ordering.svg?variant=secondary" /></a>
-  <a href="https://github.com/thiernoyunus/restaurant-ordering/stargazers"><img alt="Stars" src="https://shieldcn.dev/github/stars/thiernoyunus/restaurant-ordering.svg?variant=secondary" /></a>
-</p>
+<p align="center"><strong>Build a food order and check out.</strong></p>
 
+<p align="center"><a href="https://order-restaurant-app.netlify.app">Try it live</a> · Free · runs in your browser</p>
 
-A restaurant ordering app: add pizza, hamburger or smoothie to an order, remove items, and complete the order with a card-details form.
+<p align="center"><img src="docs/images/order.jpg" width="420" alt="Jimmy's Diner menu with a pizza and two smoothies added to the order, total $125"></p>
 
-**Live demo:** [https://order-restaurant-app.netlify.app](https://order-restaurant-app.netlify.app)
+## Pick what you want
 
-## Getting started
+Tap the **+** next to a pizza, hamburger or smoothie to add it to your order. Changed your mind? Tap **remove**.
 
-Install the dependencies and run the project:
+## Check out
 
-```
-npm install
-npm start
-```
+Your order and total price update as you go. Press **Complete order** and fill in the card form to finish. It's a practice shop, so no real payment happens.
 
-## Built with
+## Get started
 
-HTML, CSS and JavaScript, bundled with [Vite](https://vitejs.dev/).
+[Open the live demo](https://order-restaurant-app.netlify.app) in your browser. Nothing to install.
+
+## Build it yourself
+
+Run `npm install`, then `npm start`.
 
 ## Credits
 
